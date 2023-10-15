@@ -60,6 +60,12 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 ***
 
 ## Gestion du projet
-Modèle de travail : Agile avec itération fréquentes (Feedback toutes les deux semaines)
+_Modèle de travail_ : Agile avec itération fréquentes (Feedback toutes les deux semaines)
 
 ### Planning du projet
+1. Phase 1 (Mois 1) : Analyse des besoins et conception
+2. Phase 2 (Mois 2-3) : Développement et réalisation de la première itération du produit (produit test/MVP).
+3. Phase 3 (Mois 4-5) : Itérations continues et finalisation
+4. Phase 4 (Mois 6) : Mise en pratique de l'itération final
+
+_MVP_ : La première itération doit comprendre les fonctionnalités principales et basiques du logiciels : interface primitive avec affichage de l'état des sites ainsi que de leurs performances. L'on doit pouvoir observer l'état en profondeur de chaque site via l'interface de ligne de commande.
