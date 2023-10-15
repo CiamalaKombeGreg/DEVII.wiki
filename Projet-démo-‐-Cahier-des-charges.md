@@ -26,3 +26,9 @@ Le tout doit être utilisable via une interface graphique optimale et adapté à
 
 Les droits du produits final seront entièrement remis au destinataire, il doit donc être compréhensible et accessible pour une potentiel modification. Le code du produit devra être réaliser en Python avec une remise d'un descriptif du logiciel et de son contenu (fonctions, variables, commentaires, etc.).
 
+Si des frameworks sont utilisées, privilégié ceux dont le destinataire à déjà connaissances : React, Angular, Django et Vu.
+
+## Résultat attendu
+
+Le produit devra permettre de faciliter la gestion et maintenance de sites webs se trouvant dans des hébergeurs différents en les regroupant sur un même logiciel, le tout via une interface graphique optimisé aux préférences du destinataire. De plus, le logiciel doit être modifiable et donc le code compréhensible au destinataire afin que cette dernière puisse débugger et le changer à ses préférences.
+
