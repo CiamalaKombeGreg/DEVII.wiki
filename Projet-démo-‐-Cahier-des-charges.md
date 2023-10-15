@@ -16,11 +16,11 @@ _Destinataire_ : Ce logiciel est a destination de la cliente dans le cadre d'une
 Le logiciel en question doit être capable de :
 
 1. Centralisé la surveillance des sites
-2. prévoir des investigations de chaque site en particulier
+2. prévoir des investigations de chaque site en particulier via une interface de ligne de commande
 3. configurer des tests customiser pour chaque site
 4. communiquer avec chaque site, pouvoir rajouter et enlever des sites du gestionnaire
 
-**Il faut noter qu'une autorisation des hébergeurs/entreprises est nécessaire pour pouvoir rajouter un site sur le logiciel.**
+Le tout doit être utilisable via une interface graphique optimale et adapté à la maintenance de sites. **Il faut noter qu'une autorisation des hébergeurs/entreprises est nécessaire pour pouvoir rajouter un site sur le logiciel.**
 
 ## Spécificités du logiciel
 
