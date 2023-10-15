@@ -7,7 +7,7 @@ _Client(e)_ : Géraldine Durant
 
 Dans le cadre de **gestion de services webs** (sites), la cliente souhaite facilité la **maintenance de ces derniers via la création d'un logiciel regroupant des fonctionnalités et outils spécifiques approprié pour chaque sites**. Les sites en questions sont tous héberger sur des serveurs différents nécessitant un switch constant entre chaque hébergeurs pour pouvoir les vérifier.
 
-_Destinataire_ : Ce logiciel est a destination de la cliente dans le cadre d'une utilisation personnel, il est donc fort de noter que l'autorisation pour utiliser ce produit revient uniquement aux propriétaires du site en question.
+_Destinataire_ : Ce logiciel est a destination de la cliente dans le cadre d'une utilisation personnel, il est donc fort de noter que l'autorisation pour utiliser ce produit revient uniquement aux propriétaires du site en question. Le principale but est de permettre d'alléger le travail nécessaire à la maintenance et gestion de sites webs ainsi que de serveurs, cela devrait permettre de libérer du temps dans l'horaire d'activités du destinataire.
 
 ***
 
@@ -21,3 +21,8 @@ Le logiciel en question doit être capable de :
 4. communiquer avec chaque site, pouvoir rajouter et enlever des sites du gestionnaire
 
 **Il faut noter qu'une autorisation des hébergeurs/entreprises est nécessaire pour pouvoir rajouter un site sur le logiciel.**
+
+## Spécificités du logiciel
+
+Les droits du produits final seront entièrement remis au destinataire, il doit donc être compréhensible et accessible pour une potentiel modification. Le code du produit devra être réaliser en Python avec une remise d'un descriptif du logiciel et de son contenu (fonctions, variables, commentaires, etc.).
+
