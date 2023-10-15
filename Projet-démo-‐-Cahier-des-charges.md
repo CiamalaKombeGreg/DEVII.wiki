@@ -2,9 +2,9 @@
 
 _Client(e)_ : Géraldine Durant
 
-_Destinataire_ : Géraldine Durant, développeuse Full stack
-
 Dans le cadre de **gestion de services webs** (sites), la cliente souhaite facilité la **maintenance de ces derniers via la création d'un logiciel regroupant des fonctionnalités et outils spécifiques approprié pour chaque sites**. Les sites en questions sont tous héberger sur des serveurs différents nécessitant un switch constant entre chaque hébergeurs pour pouvoir les vérifier.
+
+_Destinataire_ : Ce logiciel est a destination de la cliente dans le cadre d'une utilisation personnel, il est donc fort de noter que l'autorisation pour utiliser ce produit revient uniquement aux propriétaires du site en question.
 
 ***
 
