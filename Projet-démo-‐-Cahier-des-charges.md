@@ -32,3 +32,7 @@ Si des frameworks sont utilisées, privilégié ceux dont le destinataire à dé
 
 Le produit devra permettre de faciliter la gestion et maintenance de sites webs se trouvant dans des hébergeurs différents en les regroupant sur un même logiciel, le tout via une interface graphique optimisé aux préférences du destinataire. De plus, le logiciel doit être modifiable et donc le code compréhensible au destinataire afin que cette dernière puisse débugger et le changer à ses préférences.
 
+***
+
+## Fonctionnalités attendus
+
