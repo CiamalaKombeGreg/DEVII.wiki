@@ -75,4 +75,4 @@ _Modèle de travail_ : Agile avec itération fréquentes (Feedback toutes les de
 3. Phase 3 (Mois 4-5) : Itérations continues et finalisation
 4. Phase 4 (Mois 6) : Mise en pratique de l'itération final
 
-_MVP_ : La première itération doit comprendre les fonctionnalités principales et basiques du logiciels : interface primitive avec affichage de l'état des sites ainsi que de leurs performances. L'on doit pouvoir observer l'état en profondeur de chaque site via l'interface de ligne de commande.
+_MVP_ : La première itération doit comprendre les fonctionnalités principales et basiques du logiciels : interface primitive avec affichage de l'état des sites ainsi que de leurs performances. Il doit être possible observer l'état en profondeur de chaque site via l'interface de ligne de commande.
