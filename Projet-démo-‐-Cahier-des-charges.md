@@ -5,3 +5,16 @@ _Client(e)_ : Géraldine Durant
 _Destinataire_ : Géraldine Durant, développeuse Full stack
 
 Dans le cadre de **gestion de services webs** (sites), la cliente souhaite facilité la **maintenance de ces derniers via la création d'un logiciel regroupant des fonctionnalités et outils spécifiques approprié pour chaque sites**. Les sites en questions sont tous héberger sur des serveurs différents nécessitant un switch constant entre chaque hébergeurs pour pouvoir les vérifier.
+
+***
+
+## Objectifs principaux
+
+Le logiciel en question doit être capable de :
+
+1. Centralisé la surveillance des sites
+2. prévoir des investigations de chaque site en particulier
+3. configurer des tests customiser pour chaque site
+4. communiquer avec chaque site, pouvoir rajouter et enlever des sites du gestionnaire
+
+**Il faut noter qu'une autorisation des hébergeurs/entreprises est nécessaire pour pouvoir rajouter un site sur le logiciel.**
