@@ -30,6 +30,11 @@ Si des frameworks sont utilisées, privilégié ceux dont le destinataire à dé
 
 Il nous est aussi demandé d'implémenter une interface de ligne de commande lors d'investigation de site car ce dernier est l'interface de travail principale du destinataire.
 
+## Exigences non fonctionelles
+
+* Sécurité renforcé avec chiffrement des données sensible
+* Interface ergonomique et optimisé aux besoins du destinataire
+
 ## Résultat attendu
 
 Le produit devra permettre de faciliter la gestion et maintenance de sites webs se trouvant dans des hébergeurs différents en les regroupant sur un même logiciel, le tout via une interface graphique optimisé aux préférences du destinataire. De plus, le logiciel doit être modifiable et donc le code compréhensible au destinataire afin que cette dernière puisse débugger et le changer à ses préférences.
@@ -51,3 +56,10 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 * Un système de notification précis sur le poste de travail principale notifiant le type de problème, l'endroit du problème ainsi qu'une description rapide de ce dernier. Cela permettra un temps de réaction plus court.
 
 * Le système de notification peut être modifier pour convenir à la période et aux circonstances actuel du destinataire.
+
+***
+
+## Gestion du projet
+Modèle de travail : Agile avec itération fréquentes (Feedback toutes les deux semaines)
+
+### Planning du projet
