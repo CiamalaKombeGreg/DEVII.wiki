@@ -39,5 +39,7 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 ## Fonctionnalités attendus
 
 * Un Dashboard principale permettra d'afficher et de pouvoir consulter l'état de chaque site connecté au logiciel. Cela comprend un indicateur de l'état du site (joignable, en fonctionnement, etc.) ainsi qu'un graphe présentant les performances direct de ce dernier.
+
 * Le Dashboard aura un panel indiquant des indices sur de potentielles problèmes du site sélectionner. Bien entendu, ce dernier donnera le type de problème possible : performances, codage, server, connectivité de l'IP, ...
+
 * On doit pouvoir investigué chaque site en profondeur et cela via une interface de ligne de commande
