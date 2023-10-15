@@ -28,6 +28,8 @@ Les droits du produits final seront entièrement remis au destinataire, il doit 
 
 Si des frameworks sont utilisées, privilégié ceux dont le destinataire à déjà connaissances : React, Angular, Django et Vu.
 
+Il nous est aussi demandé d'implémenter une interface de ligne de commande lors d'investigation de site car ce dernier est l'interface de travail principale du destinataire.
+
 ## Résultat attendu
 
 Le produit devra permettre de faciliter la gestion et maintenance de sites webs se trouvant dans des hébergeurs différents en les regroupant sur un même logiciel, le tout via une interface graphique optimisé aux préférences du destinataire. De plus, le logiciel doit être modifiable et donc le code compréhensible au destinataire afin que cette dernière puisse débugger et le changer à ses préférences.
@@ -36,3 +38,10 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 
 ## Fonctionnalités attendus
 
+* Un Dashboard principale permettra d'afficher et de pouvoir consulter l'état de chaque site connecté au logiciel. Cela comprend un indicateur de l'état du site (joignable, en fonctionnement, etc.) ainsi qu'un graphe présentant les performances direct de ce dernier.
+* Le Dashboard aura un panel indiquant des indices sur de potentielles problèmes du site sélectionner. Bien entendu, ce dernier donnera le type de problème possible : 
+- Performances (délai au temps de chargement de la page)
+- Codage (erreur 500)
+- server (pas d'accès à la base de donnée)
+- connectivité de l'IP
+* On doit pouvoir investigué chaque site en profondeur et cela via une interface de ligne de commande
