@@ -62,7 +62,7 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 
 * Un système de notification précis sur le poste de travail principale notifiant le type de problème, l'endroit du problème ainsi qu'une description rapide de ce dernier. Cela permettra un temps de réaction plus court.
 
-* Le système de notification peut être modifier pour convenir à la période et aux circonstances actuel du destinataire.
+* Le système de notification peut être modifier pour convenir à la période et aux circonstances actuel du destinataire. Lors des périodes offline (week-end et nuit), le système privilégiera les SMS et mails en cas d'alerte et notification, cette option peut elle aussi être adapté par l'utilisateur.
 
 ***
 
