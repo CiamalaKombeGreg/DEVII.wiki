@@ -38,8 +38,16 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites webs 
 
 ## Fonctionnalités attendus
 
-* Un Dashboard principale permettra d'afficher et de pouvoir consulter l'état de chaque site connecté au logiciel. Cela comprend un indicateur de l'état du site (joignable, en fonctionnement, etc.) ainsi qu'un graphe présentant les performances direct de ce dernier.
+* Un Dashboard principale permettra d'afficher et de pouvoir consulter l'état de chaque site connecté au logiciel. Cela comprend un indicateur de l'état du site (joignable, en fonctionnement, etc.) ainsi qu'un graphe présentant les performances direct de ce dernier
 
-* Le Dashboard aura un panel indiquant des indices sur de potentielles problèmes du site sélectionner. Bien entendu, ce dernier donnera le type de problème possible : performances, codage, server, connectivité de l'IP, ...
+* Le Dashboard aura un panel indiquant des indices sur de potentielles problèmes du site sélectionner. Bien entendu, ce dernier donnera le type de problème possible : performances, codage, server, connectivité de l'IP, …
 
-* On doit pouvoir investigué chaque site en profondeur et cela via une interface de ligne de commande
+* On doit pouvoir investigué chaque site en profondeur et cela via une interface de ligne de commande adapté à chaque site. Cette interface doit aussi être comprise à côté du dashboard principale (celui où l'on vérifie l'état du site)
+
+* Via l'interface de ligne de commande, l'on peut : observer l'états des ports du site, temps de chargement de la page d'accueil du site, afficher le type de site actuel, …
+
+* Une option de customisation des tests à effectuer sur chaque sites, il faut prendre en compte que chaque site peut avoir un type différent (statique, CMS, dynamique sur mesure, …). Le logiciel doit donc être capable d'adapter et configurer les tests nécessaires à chacun de ces types. Les tets comprennent par exemple une option permettant de spécifier les données à conserver dans l'historique des performances et disponibilités.
+
+* Un système de notification précis sur le poste de travail principale notifiant le type de problème, l'endroit du problème ainsi qu'une description rapide de ce dernier. Cela permettra un temps de réaction plus court.
+
+* Le système de notification peut être modifier pour convenir à la période et aux circonstances actuel du destinataire.
