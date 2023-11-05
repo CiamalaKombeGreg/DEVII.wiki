@@ -15,7 +15,7 @@ _Destinataire_ : Ce logiciel est à destination de la cliente dans le cadre d'un
 
 Le logiciel en question doit être capable de :
 
-1. réduire le temps supplémentaire dédié sur chaque interface des serveurs et sites en les regroupant sur un seul et même interface centralisé
+1. réduire le temps supplémentaire dédié sur chaque interface des serveurs et sites en les regroupant sur un seul et même interface centralisée
 2. prévoir une interface de ligne de commande, outil de travail familier de la cliente
 3. configurer des tests personnaliser pour chaque site, plus besoin de rechercher les tests nécessaires en fonction du support
 4. pouvoir rajouter et enlever chaque site du gestionnaire ainsi qu'être capable de communiquer avec eux
@@ -68,9 +68,9 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites web s
 _Modèle de travail_ : Agile avec itération fréquentes (Feedback toutes les deux semaines)
 
 ### Planning du projet
-1. Phase 1 (Semaine 1-2) : Analyse des besoins et conception
-2. Phase 2 (Semaine 3-4) : Développement et réalisation de la première itération du produit (produit test/MVP).
-3. Phase 3 (Semaine 5-6) : Itérations continues et finalisation
-4. Phase 4 (Semaine 7-8) : Mise en pratique de l'itération final
+1. Phase 1 (Semaines 1-2) : Analyse des besoins et conception
+2. Phase 2 (Semaines 3-4) : Développement et réalisation de la première itération du produit (produit test/MVP).
+3. Phase 3 (Semaines 5-6) : Itérations continues et finalisation
+4. Phase 4 (Semaines 7-8) : Mise en pratique de l'itération final
 
 _MVP_ : La première itération doit comprendre les fonctionnalités principales et basiques du logiciel : interface primitive avec affichage de l'état des sites ainsi que de leurs performances. Il doit être possible observer l'état en profondeur de chaque site via l'interface de ligne de commande.
