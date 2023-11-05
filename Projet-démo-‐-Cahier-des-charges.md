@@ -15,12 +15,12 @@ _Destinataire_ : Ce logiciel est à destination de la cliente dans le cadre d'un
 
 Le logiciel en question doit être capable de :
 
-1. Centralisé la surveillance des sites
-2. prévoir des investigations de chaque site en particulier via une interface de ligne de commande
-3. configurer des tests personnaliser pour chaque site
-4. communiquer avec chaque site, pouvoir rajouter et enlever des sites du gestionnaire
+1. réduire le temps supplémentaire dédié sur chaque interface des serveurs et sites en les regroupant sur un seul et même interface centralisé
+2. prévoir une interface de ligne de commande, outil de travail familier de la cliente
+3. configurer des tests personnaliser pour chaque site, plus besoin de rechercher les tests nécessaires en fonction du support
+4. pouvoir rajouter et enlever chaque site du gestionnaire ainsi qu'être capable de communiquer avec eux
 
-Le tout doit être utilisable via une interface graphique optimale et adapté à la maintenance de sites. **Il faut noter qu'une autorisation des hébergeurs/entreprises est nécessaire pour pouvoir rajouter un site sur le logiciel.**
+Le tout doit être utilisable via une interface graphique optimale et adapté à la maintenance de sites.
 
 ## Spécificités du logiciel
 
@@ -36,8 +36,6 @@ Il nous est aussi demandé d'implémenter une interface de ligne de commande lor
 * Interface ergonomique et optimisé aux besoins du destinataire
 
 ## Contraintes
-
-Des autorisations sont nécessaires pour la connectivité de chaque site sur le logiciel, ses autorisations reviennent des hébergeurs et entreprises concernés.
 
 * Respect des réglementations de protections des données
 * Produit codé et développé en python
@@ -70,9 +68,9 @@ Le produit devra permettre de faciliter la gestion et maintenance de sites web s
 _Modèle de travail_ : Agile avec itération fréquentes (Feedback toutes les deux semaines)
 
 ### Planning du projet
-1. Phase 1 (Mois 1) : Analyse des besoins et conception
-2. Phase 2 (Mois 2-3) : Développement et réalisation de la première itération du produit (produit test/MVP).
-3. Phase 3 (Mois 4-5) : Itérations continues et finalisation
-4. Phase 4 (Mois 6) : Mise en pratique de l'itération final
+1. Phase 1 (Semaine 1-2) : Analyse des besoins et conception
+2. Phase 2 (Semaine 3-4) : Développement et réalisation de la première itération du produit (produit test/MVP).
+3. Phase 3 (Semaine 5-6) : Itérations continues et finalisation
+4. Phase 4 (Semaine 7-8) : Mise en pratique de l'itération final
 
 _MVP_ : La première itération doit comprendre les fonctionnalités principales et basiques du logiciel : interface primitive avec affichage de l'état des sites ainsi que de leurs performances. Il doit être possible observer l'état en profondeur de chaque site via l'interface de ligne de commande.
